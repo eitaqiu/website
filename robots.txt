@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eitaqiu.github.io/website/sitemap.xml
